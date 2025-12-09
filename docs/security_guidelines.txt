@@ -1,0 +1,3 @@
+All visitors must sign in at the front desk.
+Data classifications are: Public, Internal, Confidential, and Restricted.
+Do not share badges with others.

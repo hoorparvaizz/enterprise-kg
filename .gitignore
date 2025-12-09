@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+faiss_index.bin
+index_metadata.json
+.DS_Store

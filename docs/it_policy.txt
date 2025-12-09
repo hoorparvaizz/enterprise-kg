@@ -1,0 +1,3 @@
+Employees must use strong passwords with at least 12 characters.
+Remote access requires VPN and multi-factor authentication (MFA).
+Devices must be encrypted and auto-lock after 5 minutes of inactivity.
